@@ -1,0 +1,10 @@
+# PyCharm Settings
+.idea/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+
+# Airflow Log files
+logs/
+*.pid
